@@ -1,1 +1,1 @@
-![](https://windstorm-mc.vercel.app/logo.png)
+![WindStorm](https://windstorm-mc.vercel.app/logo.png)
