@@ -1,1 +1,1 @@
-Cualquier duda que tengas puedes ir al [Discord Oficial](https://discord.gg/qnxMMkYfgz) y encontraras tu respuesta aqui.
+Cualquier duda que tengas puedes ir al [Discord Oficial](https://discord.gg/qnxMMkYfgz) y o ir a [Discuciones](https://github.com/Criss9raMC/windstorm/issues/1), en la wiki solo encontraras preguntas frecuentes (FAQ).
