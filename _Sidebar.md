@@ -1,1 +1,1 @@
-No sabes que es esto? Lee [Inicio](https://github.com/Criss9raMC/windstorm/wiki/Inicio)
+![](https://windstorm-mc.vercel.app/logo.png)
