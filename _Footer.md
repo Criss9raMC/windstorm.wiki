@@ -1,0 +1,1 @@
+Cualquier duda que tengas puedes ir al [Discord Oficial](https://discord.gg/qnxMMkYfgz) y encontraras tu respuesta aqui.
